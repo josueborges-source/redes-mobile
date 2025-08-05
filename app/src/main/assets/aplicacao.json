@@ -1,0 +1,957 @@
+[
+  {
+    "id": "1.1",
+    "nome": "3G-324M",
+    "exemplo": "protocol=3G-324M\ncall_type=video\nbitrate=384000"
+  },
+  {
+    "id": "1.2",
+    "nome": "9P (protocol)",
+    "exemplo": "version=9P2000\nmsize=8192\npath=/root/file.txt"
+  },
+  {
+    "id": "1.3",
+    "nome": "Acct URI scheme",
+    "exemplo": "scheme=acct\nuser=john.doe\ndomain=example.com"
+  },
+  {
+    "id": "1.4",
+    "nome": "Advanced Message Queuing Protocol",
+    "exemplo": "queue=orders\nexchange=amq.direct\nrouting_key=processing"
+  },
+  {
+    "id": "1.5",
+    "nome": "Aggregate Level Simulation Protocol",
+    "exemplo": "exercise_id=ALSP-2023\nentity_type=tank\nstatus=active"
+  },
+  {
+    "id": "1.6",
+    "nome": "ALTS",
+    "exemplo": "handshake=ALTSv1\npeer_identity=service-account@project.iam.gserviceaccount.com"
+  },
+  {
+    "id": "1.7",
+    "nome": "Apache Thrift",
+    "exemplo": "service=UserService\nmethod=getUser\nparam=user123"
+  },
+  {
+    "id": "1.8",
+    "nome": "Architecture for Control Networks",
+    "exemplo": "universe=1\nprotocol=ACN-E1.31\npriority=100"
+  },
+  {
+    "id": "1.9",
+    "nome": "ARPA Host Name Server Protocol",
+    "exemplo": "query=host7.arpa\ntype=PTR\nclass=IN"
+  },
+  {
+    "id": "1.10",
+    "nome": "Apache Avro",
+    "exemplo": "schema=user.avsc\ndata={\"name\":\"Alice\",\"age\":30}"
+  },
+  {
+    "id": "1.11",
+    "nome": "BitTorrent",
+    "exemplo": "info_hash=2b86b...\npeer_id=AZ2060...\nport=6881"
+  },
+  {
+    "id": "1.12",
+    "nome": "BitTorrent tracker",
+    "exemplo": "event=started\ninfo_hash=5d9c8...\ndownloaded=0"
+  },
+  {
+    "id": "1.13",
+    "nome": "BlueTrace",
+    "exemplo": "protocol=BlueTrace\nuser_id=user:9a8b7c\ntempID=xyz123"
+  },
+  {
+    "id": "1.14",
+    "nome": "Boot Service Discovery Protocol",
+    "exemplo": "service=pxe\ndomain=corp.net\nserver=192.168.1.100"
+  },
+  {
+    "id": "1.15",
+    "nome": "CalDAV",
+    "exemplo": "method=REPORT\ncalendar=user@cal.example.com\nresource=events"
+  },
+  {
+    "id": "1.16",
+    "nome": "CAMEL Application Part",
+    "exemplo": "operation=InitialDP\nmsisdn=5511987654321\ngsmSCF=scf.example.com"
+  },
+  {
+    "id": "1.17",
+    "nome": "CCSO Nameserver",
+    "exemplo": "query=ph\nserver=qi.uc.edu\nformat=CCSO"
+  },
+  {
+    "id": "1.18",
+    "nome": "CECPQ1",
+    "exemplo": "key_exchange=CECPQ1\npublic_key=7a3b9...\nalgorithm=hybrid"
+  },
+  {
+    "id": "1.19",
+    "nome": "CECPQ2",
+    "exemplo": "key_exchange=CECPQ2\npublic_key=5f8e2...\nalgorithm=postquantum"
+  },
+  {
+    "id": "1.20",
+    "nome": "Character Generator Protocol",
+    "exemplo": "port=19\nprotocol=CHARGEN\nmode=ascii"
+  },
+  {
+    "id": "1.21",
+    "nome": "Colored Coins",
+    "exemplo": "asset_id=COLOR:6d04...\namount=250\ndestination=1A1zP1..."
+  },
+  {
+    "id": "1.22",
+    "nome": "Comparison of MQTT implementations",
+    "exemplo": "broker=test.mosquitto.org\ntopic=sensors/temp\nqos=1"
+  },
+  {
+    "id": "1.23",
+    "nome": "Constrained Application Protocol",
+    "exemplo": "method=GET\npath=/temperature\ncontent_format=0"
+  },
+  {
+    "id": "1.24",
+    "nome": "CryptoNote",
+    "exemplo": "tx_hash=8ab3c...\nring_size=11\npayment_id=0000"
+  },
+  {
+    "id": "1.25",
+    "nome": "D-Bus",
+    "exemplo": "interface=org.freedesktop.DBus\nmember=Hello\npath=/org/example"
+  },
+  {
+    "id": "1.26",
+    "nome": "Daytime Protocol",
+    "exemplo": "protocol=DAYTIME\nport=13\nformat=RFC867"
+  },
+  {
+    "id": "1.27",
+    "nome": "Decentralized autonomous organization",
+    "exemplo": "contract=DAO\nproposal_id=42\nvote=yes"
+  },
+  {
+    "id": "1.28",
+    "nome": "Decentralized Privacy-Preserving Proximity Tracing",
+    "exemplo": "protocol=DP-3T\ntemporary_id=ABCD-1234\nrssi=-65"
+  },
+  {
+    "id": "1.29",
+    "nome": "Delegated credential",
+    "exemplo": "algorithm=ED25519\nvalidity=86400\nissuer=ca.example.com"
+  },
+  {
+    "id": "1.30",
+    "nome": "DHCP snooping",
+    "exemplo": "interface=eth0\nstatus=trusted\nvlan=100"
+  },
+  {
+    "id": "1.31",
+    "nome": "DHCPv6",
+    "exemplo": "iaid=12345678\nduid=0001...\nipv6=2001:db8::1"
+  },
+  {
+    "id": "1.32",
+    "nome": "Diameter (protocol)",
+    "exemplo": "command=Credit-Control\napplication=4\nhop=1"
+  },
+  {
+    "id": "1.33",
+    "nome": "DICOM",
+    "exemplo": "sop_class=1.2.840...\npatient_id=PT123\nmodality=CT"
+  },
+  {
+    "id": "1.34",
+    "nome": "Direct Save Protocol",
+    "exemplo": "action=save\ntarget=file:///documents/report.docx\nsource=webapp"
+  },
+  {
+    "id": "1.35",
+    "nome": "Directory Access Protocol",
+    "exemplo": "base_dn=dc=example,dc=com\nscope=subtree\nfilter=(cn=John*)"
+  },
+  {
+    "id": "1.36",
+    "nome": "Discard Protocol",
+    "exemplo": "port=9\nprotocol=DISCARD\npacket_size=1024"
+  },
+  {
+    "id": "1.37",
+    "nome": "Distributed Codec Engine",
+    "exemplo": "engine_id=DCE-1\nformat=H264\nresolution=1920x1080"
+  },
+  {
+    "id": "1.38",
+    "nome": "Distributed Data Management Architecture",
+    "exemplo": "transaction_id=TX987\noperation=UPDATE\nobject=Customer:456"
+  },
+  {
+    "id": "1.39",
+    "nome": "Distributed Data Protocol",
+    "exemplo": "collection=users\nmethod=insert\ndoc_id=user789"
+  },
+  {
+    "id": "1.40",
+    "nome": "Distributed Interactive Simulation",
+    "exemplo": "exercise_id=DIS-EX-2023\nentity_id=E123\nentity_type=aircraft"
+  },
+  {
+    "id": "1.41",
+    "nome": "Distributed Social Networking Protocol",
+    "exemplo": "activity=Create\nobject=Note\nauthor=@alice@example.social"
+  },
+  {
+    "id": "1.42",
+    "nome": "DNS over HTTPS",
+    "exemplo": "method=POST\npath=/dns-query\ncontent_type=application/dns-message"
+  },
+  {
+    "id": "1.43",
+    "nome": "DNS over TLS",
+    "exemplo": "server=dns.example.com\nport=853\nquery=example.com"
+  },
+  {
+    "id": "1.44",
+    "nome": "Domain Name System",
+    "exemplo": "query=example.com\ntype=A\nclass=IN"
+  },
+  {
+    "id": "1.45",
+    "nome": "DRDA",
+    "exemplo": "command=EXCSAT\ncorrelation_id=1\ncodepage=1208"
+  },
+  {
+    "id": "1.46",
+    "nome": "Dynamic Host Configuration Protocol",
+    "exemplo": "op=BOOTREQUEST\nchaddr=00:1A:2B:3C:4D:5E\nrequested_ip=192.168.1.100"
+  },
+  {
+    "id": "1.47",
+    "nome": "Echo Protocol",
+    "exemplo": "port=7\nprotocol=ECHO\nmessage=test_string"
+  },
+  {
+    "id": "1.48",
+    "nome": "EGL (API)",
+    "exemplo": "config_id=EGL_CONFIG\nsurface_type=WINDOW\nbuffer_size=32"
+  },
+  {
+    "id": "1.49",
+    "nome": "Etch (protocol)",
+    "exemplo": "service=Calculator\nmethod=add\nparams=5,7"
+  },
+  {
+    "id": "1.50",
+    "nome": "Exchange ActiveSync",
+    "exemplo": "cmd=Sync\ncollection=Inbox\nsync_key=123456"
+  },
+  {
+    "id": "1.51",
+    "nome": "Extensible Provisioning Protocol",
+    "exemplo": "command=create\ndomain=example.xyz\nperiod=1"
+  },
+  {
+    "id": "1.52",
+    "nome": "Fibre Channel over IP",
+    "exemplo": "fcp_cmd=WRITE\nlun=0x00\nfcid=0x01a203"
+  },
+  {
+    "id": "1.53",
+    "nome": "File Transfer Protocol",
+    "exemplo": "command=RETR\nfilename=report.pdf\nmode=binary"
+  },
+  {
+    "id": "1.54",
+    "nome": "Financial Information eXchange",
+    "exemplo": "35=8\n49=TRADER01\n55=USD/BRL"
+  },
+  {
+    "id": "1.55",
+    "nome": "Firo (cryptocurrency)",
+    "exemplo": "txid=abc123...\nlelantus_id=FIRO-456\namount=12.5"
+  },
+  {
+    "id": "1.56",
+    "nome": "FTAM",
+    "exemplo": "action=read\nfilename=/reports/Q3.doc\nconformance=ISO8571"
+  },
+  {
+    "id": "1.57",
+    "nome": "Gemini (protocol)",
+    "exemplo": "status=20\nmeta=text/gemini\nbody=Welcome to Gemini"
+  },
+  {
+    "id": "1.58",
+    "nome": "Gnutella",
+    "exemplo": "descriptor=PING\nhops=1\npayload=0"
+  },
+  {
+    "id": "1.59",
+    "nome": "GPSoverIP",
+    "exemplo": "latitude=-23.5505\nlongitude=-46.6333\naccuracy=5m"
+  },
+  {
+    "id": "1.60",
+    "nome": "HTTP",
+    "exemplo": "method=GET\npath=/index.html\nversion=HTTP/1.1\nhost=www.exemplo.com"
+  },
+  {
+    "id": "1.61",
+    "nome": "HTTP/2",
+    "exemplo": "method=POST\npath=/api/data\nscheme=https\nauthority=api.example.com"
+  },
+  {
+    "id": "1.62",
+    "nome": "HTTP message body",
+    "exemplo": "content_type=application/json\nlength=128\nbody={\"key\":\"value\"}"
+  },
+  {
+    "id": "1.63",
+    "nome": "HTTP/3",
+    "exemplo": "method=GET\npath=/quic-test\nversion=HTTP/3\nalpn=h3"
+  },
+  {
+    "id": "1.64",
+    "nome": "Hyper Text Coffee Pot Control Protocol",
+    "exemplo": "method=BREW\npot=coffee-pot-1\nadd=cream"
+  },
+  {
+    "id": "1.65",
+    "nome": "Hyphanet",
+    "exemplo": "uri=CHK@abc123...\ndatatype=text/plain\nversion=Fred/0.7"
+  },
+  {
+    "id": "1.66",
+    "nome": "I2P",
+    "exemplo": "dest=xyz.i2p\nb32=abcde...\ntunnel=0"
+  },
+  {
+    "id": "1.67",
+    "nome": "IBM Advanced Program-to-Program Communication",
+    "exemplo": "verb=GET\nresource=/Q1\ncorrelid=APPC-123"
+  },
+  {
+    "id": "1.68",
+    "nome": "INAP",
+    "exemplo": "operation=InitialDP\nmsisdn=5511999999999\nservice_key=42"
+  },
+  {
+    "id": "1.69",
+    "nome": "Inter-Asterisk eXchange",
+    "exemplo": "action=Originate\nchannel=SIP/101\nexten=200"
+  },
+  {
+    "id": "1.70",
+    "nome": "Internationalized Resource Identifier",
+    "exemplo": "scheme=acct\nuser=用户@例子.测试\nhost=example.com"
+  },
+  {
+    "id": "1.71",
+    "nome": "Internet Communications Engine",
+    "exemplo": "operation=query\nproxy=DataService\nrequest=SELECT * FROM Users"
+  },
+  {
+    "id": "1.72",
+    "nome": "Internet Content Adaptation Protocol",
+    "exemplo": "method=respmod\nicap-version=1.0\nencapsulated=res-hdr=0, res-body=128"
+  },
+  {
+    "id": "1.73",
+    "nome": "Internet Open Trading Protocol",
+    "exemplo": "transaction=Purchase\noffer_id=OFFER-2023\npayment=credit"
+  },
+  {
+    "id": "1.74",
+    "nome": "Internet Printing Protocol",
+    "exemplo": "operation=Print-Job\nprinter=hp-color\ncopies=2"
+  },
+  {
+    "id": "1.75",
+    "nome": "InterPlanetary File System",
+    "exemplo": "cid=bafy...\nprotocol=/ipfs/bitswap\npeer=QmXyZ..."
+  },
+  {
+    "id": "1.76",
+    "nome": "IRC",
+    "exemplo": "command=PRIVMSG\ntarget=#channel\ntext=Hello World"
+  },
+  {
+    "id": "1.77",
+    "nome": "ISCSI",
+    "exemplo": "op=login\ntarget=iqn.2023-01.com.example:storage\niqn=initiator"
+  },
+  {
+    "id": "1.78",
+    "nome": "ISDN User Part",
+    "exemplo": "message_type=IAM\ncic=1\ncalled=551112345678"
+  },
+  {
+    "id": "1.79",
+    "nome": "Java Naming and Directory Interface",
+    "exemplo": "context=java:comp/env\nname=jdbc/Database\ntype=DataSource"
+  },
+  {
+    "id": "1.80",
+    "nome": "JREAP",
+    "exemplo": "operation=Query\nsession_id=JREAP-123\nquery_type=CDR"
+  },
+  {
+    "id": "1.81",
+    "nome": "Lightweight Directory Access Protocol",
+    "exemplo": "dn=cn=user,dc=example,dc=com\nattribute=mail\nscope=base"
+  },
+  {
+    "id": "1.82",
+    "nome": "Link-Local Multicast Name Resolution",
+    "exemplo": "question=host.local.\ntype=A\nclass=IN"
+  },
+  {
+    "id": "1.83",
+    "nome": "List of products that support SMB",
+    "exemplo": "protocol=SMB\nversion=3.1.1\nclient=Windows 10"
+  },
+  {
+    "id": "1.84",
+    "nome": "List of web service protocols",
+    "exemplo": "protocol=SOAP\nbinding=HTTP\nencoding=XML"
+  },
+  {
+    "id": "1.85",
+    "nome": "LysKOM",
+    "exemplo": "call=login\nuser=alice\nconf=10"
+  },
+  {
+    "id": "1.86",
+    "nome": "Mail Transfer Protocol",
+    "exemplo": "command=RCPT TO:<recipient@example.com>\nfrom=<sender@domain.com>"
+  },
+  {
+    "id": "1.87",
+    "nome": "Matrix (protocol)",
+    "exemplo": "method=PUT\npath=/rooms/!roomid:matrix.org/state/event.type\ncontent={\"body\":\"Hello\"}"
+  },
+  {
+    "id": "1.88",
+    "nome": "MAVLink",
+    "exemplo": "system_id=1\ncomponent_id=1\nmessage_id=HEARTBEAT"
+  },
+  {
+    "id": "1.89",
+    "nome": "Media Resource Control Protocol",
+    "exemplo": "method=SETUP\nsession=123456\ncontrol=rtsp://example.com/track1"
+  },
+  {
+    "id": "1.90",
+    "nome": "Message Oriented Text Interchange Systems",
+    "exemplo": "operation=SEND\nqueue=ORDERS.INPUT\ncorrelid=MOTIS-001"
+  },
+  {
+    "id": "1.91",
+    "nome": "Message Send Protocol",
+    "exemplo": "recipient=user@domain\nsubject=Urgent\nbody=Meeting at 3PM"
+  },
+  {
+    "id": "1.92",
+    "nome": "Message Session Relay Protocol",
+    "exemplo": "method=SEND\npath=msrp://alice.example.com:2855/jshA7we;tcp\ncontent_type=text/plain"
+  },
+  {
+    "id": "1.93",
+    "nome": "Microsoft Media Server",
+    "exemplo": "protocol=MMS\nport=1755\nfile=video.wmv"
+  },
+  {
+    "id": "1.94",
+    "nome": "MIMIC Simulator",
+    "exemplo": "simulation_id=NETWORK-01\nprotocol=SNMP\nagent=192.168.1.1"
+  },
+  {
+    "id": "1.95",
+    "nome": "MMS Architecture",
+    "exemplo": "content_type=application/vnd.wap.mms-message\nfrom=+5511987654321\nto=+551112345678"
+  },
+  {
+    "id": "1.96",
+    "nome": "Mobile Application Part",
+    "exemplo": "operation=UpdateLocation\nimsi=310150123456789\nvlr=vlr.example.com"
+  },
+  {
+    "id": "1.97",
+    "nome": "Model Context Protocol",
+    "exemplo": "context_id=CTX-001\nmodel=Thermal\nversion=2.1"
+  },
+  {
+    "id": "1.98",
+    "nome": "Monero",
+    "exemplo": "txid=4ab3c...\nringct=true\npayment_id=00000000"
+  },
+  {
+    "id": "1.99",
+    "nome": "Mosh (software)",
+    "exemplo": "user=remote_user\nhost=server.example.com\nport=60001"
+  },
+  {
+    "id": "1.100",
+    "nome": "MQTT",
+    "exemplo": "topic=sensors/temperature\nqos=1\npayload=23.5"
+  },
+  {
+    "id": "1.101",
+    "nome": "Multicast DNS",
+    "exemplo": "query=printer.local.\ntype=PTR\nclass=IN"
+  },
+  {
+    "id": "1.102",
+    "nome": "Nano (cryptocurrency)",
+    "exemplo": "action=send\nfrom=nano_123...\nto=nano_abc...\namount=0.5"
+  },
+  {
+    "id": "1.103",
+    "nome": "National Transportation Communications for Intelligent Transportation System Protocol",
+    "exemplo": "msg_id=1209\ncenter_id=1\ndevice=field_unit_5"
+  },
+  {
+    "id": "1.104",
+    "nome": "Net-SNMP",
+    "exemplo": "oid=1.3.6.1.2.1.1.5.0\ntype=OctetString\nvalue=router1"
+  },
+  {
+    "id": "1.105",
+    "nome": "NETCONF",
+    "exemplo": "message_id=101\noperation=get-config\nsource=running"
+  },
+  {
+    "id": "1.106",
+    "nome": "Network File System",
+    "exemplo": "procedure=LOOKUP\nfh=0x8123abc\nfilename=document.txt"
+  },
+  {
+    "id": "1.107",
+    "nome": "Network News Transfer Protocol",
+    "exemplo": "command=ARTICLE\nmessage_id=<123456@news.example.com>\ngroup=comp.lang.python"
+  },
+  {
+    "id": "1.108",
+    "nome": "Network Time Protocol",
+    "exemplo": "version=4\nmode=client\nstratum=2"
+  },
+  {
+    "id": "1.109",
+    "nome": "Newcastle Connection",
+    "exemplo": "opcode=OPEN\nfile=/data/file1\nmode=read"
+  },
+  {
+    "id": "1.110",
+    "nome": "NewHope",
+    "exemplo": "algorithm=NewHope-1024\npublic_key=9a8b7c...\nrole=initiator"
+  },
+  {
+    "id": "1.111",
+    "nome": "NISO Circulation Interchange Protocol",
+    "exemplo": "transaction=Checkout\nitem=ISBN9780123456789\npatron=ID12345"
+  },
+  {
+    "id": "1.112",
+    "nome": "Nym (mixnet)",
+    "exemplo": "recipient=ClientA\nsender=ClientB\nmix_hops=3"
+  },
+  {
+    "id": "1.113",
+    "nome": "OFTP",
+    "exemplo": "command=SF\nfile=invoice.edi\ncredit=100"
+  },
+  {
+    "id": "1.114",
+    "nome": "Open Control Architecture",
+    "exemplo": "component_id=OCA-001\nmethod=SetParameter\nparam=Volume"
+  },
+  {
+    "id": "1.115",
+    "nome": "Open Settlement Protocol",
+    "exemplo": "service=voice\nsession_id=OSP-123\ndestination=+441234567890"
+  },
+  {
+    "id": "1.116",
+    "nome": "Open Shortest Path First",
+    "exemplo": "type=Hello\nrouter_id=10.0.0.1\narea=0.0.0.0"
+  },
+  {
+    "id": "1.117",
+    "nome": "Peercoin",
+    "exemplo": "txid=peer123...\nppc_amount=10.5\nproof_type=proof-of-stake"
+  },
+  {
+    "id": "1.118",
+    "nome": "People Finder Interchange Format",
+    "exemplo": "pfif_version=1.4\nrecord_id=PF-001\nstatus=is_note_author"
+  },
+  {
+    "id": "1.119",
+    "nome": "Precision Time Protocol",
+    "exemplo": "version=2\nmessage_type=Sync\nclock_id=00:1B:44:11:3A:C7"
+  },
+  {
+    "id": "1.120",
+    "nome": "QOTD",
+    "exemplo": "port=17\nprotocol=QOTD\nquote=Carpe Diem"
+  },
+  {
+    "id": "1.121",
+    "nome": "RADIUS",
+    "exemplo": "code=Access-Request\nusername=user1\nnas_ip=192.168.1.1"
+  },
+  {
+    "id": "1.122",
+    "nome": "RadSec",
+    "exemplo": "code=Accounting-Request\nsession_id=RADSEC-123\ntls=yes"
+  },
+  {
+    "id": "1.123",
+    "nome": "Real Data Transport",
+    "exemplo": "stream_id=RDATA-001\nformat=MP3\nbitrate=128000"
+  },
+  {
+    "id": "1.124",
+    "nome": "Real-Time Streaming Protocol",
+    "exemplo": "method=DESCRIBE\nurl=rtsp://media.example.com/movie.mp4\nsequence=1"
+  },
+  {
+    "id": "1.125",
+    "nome": "Real-time Transport Protocol",
+    "exemplo": "payload=96\nssrc=0x1A2B3C4D\ntimestamp=12345678"
+  },
+  {
+    "id": "1.126",
+    "nome": "Realtek Remote Control Protocol",
+    "exemplo": "device=TV\ncommand=PowerOn\ncode=0xA1B2"
+  },
+  {
+    "id": "1.127",
+    "nome": "Remote Desktop Protocol",
+    "exemplo": "action=connect\nserver=rdp.example.com\nusername=admin"
+  },
+  {
+    "id": "1.128",
+    "nome": "RESTful Provisioning Protocol",
+    "exemplo": "method=POST\npath=/Users\ncontent_type=application/scim+json"
+  },
+  {
+    "id": "1.129",
+    "nome": "RFB (protocol)",
+    "exemplo": "client_version=RFB 003.008\nserver_version=RFB 003.008\npixel_format=32"
+  },
+  {
+    "id": "1.130",
+    "nome": "Rtelnet",
+    "exemplo": "command=connect\ntarget=192.168.1.100\nport=23"
+  },
+  {
+    "id": "1.131",
+    "nome": "RTP Control Protocol",
+    "exemplo": "ssrc=0x1A2B3C4D\npackets_lost=0\njitter=5"
+  },
+  {
+    "id": "1.132",
+    "nome": "RVU protocol",
+    "exemplo": "command=StartStream\nclient=RVU-Player\ncontent_id=Movie123"
+  },
+  {
+    "id": "1.133",
+    "nome": "SDEP",
+    "exemplo": "transaction=SDEP-001\ncommand=GetDeviceInfo\ndevice_id=BLE123"
+  },
+  {
+    "id": "1.134",
+    "nome": "Secure Reliable Transport",
+    "exemplo": "stream_id=SRT-001\nlatency=120\nencryption=AES-128"
+  },
+  {
+    "id": "1.135",
+    "nome": "Secure Shell",
+    "exemplo": "protocol=SSH-2.0-OpenSSH\ncipher=aes256-ctr\nuser=root"
+  },
+  {
+    "id": "1.136",
+    "nome": "Server Message Block",
+    "exemplo": "command=Read\nfile_id=0xF001\noffset=0"
+  },
+  {
+    "id": "1.137",
+    "nome": "Server Routing Protocol",
+    "exemplo": "action=RouteUpdate\nserver=SRV-002\nmetric=10"
+  },
+  {
+    "id": "1.138",
+    "nome": "Service discovery",
+    "exemplo": "service=_http._tcp.local.\ndomain=local.\nttl=120"
+  },
+  {
+    "id": "1.139",
+    "nome": "Service layer",
+    "exemplo": "layer=Application\nprotocol=CoAP\nservice=DeviceManagement"
+  },
+  {
+    "id": "1.140",
+    "nome": "Session Initiation Protocol",
+    "exemplo": "method=INVITE\nfrom=sip:caller@domain.com\nto=sip:callee@example.org"
+  },
+  {
+    "id": "1.141",
+    "nome": "Shared resource",
+    "exemplo": "resource=//server/share\nprotocol=SMB\npermissions=rw"
+  },
+  {
+    "id": "1.142",
+    "nome": "ShimmerCat",
+    "exemplo": "method=PRI *\npath=/*\nversion=HTTP/2.0"
+  },
+  {
+    "id": "1.143",
+    "nome": "Signal Protocol",
+    "exemplo": "session_id=SIGNAL-123\nidentity_key=IKabc...\nprekey_id=1001"
+  },
+  {
+    "id": "1.144",
+    "nome": "SIMPLE (instant messaging protocol)",
+    "exemplo": "event=message\nfrom=user@im.example.com\nbody=Hello"
+  },
+  {
+    "id": "1.145",
+    "nome": "SIMPLE (military communications protocol)",
+    "exemplo": "unit=Alpha-1\nmessage=STATUSREQ\nlocation=GRID AB1234"
+  },
+  {
+    "id": "1.146",
+    "nome": "Simple Network Management Protocol",
+    "exemplo": "version=2c\ncommunity=public\noid=1.3.6.1.2.1.1.1.0"
+  },
+  {
+    "id": "1.147",
+    "nome": "Simple Sensor Interface protocol",
+    "exemplo": "sensor_id=TEMP-001\nvalue=23.5\nunits=C"
+  },
+  {
+    "id": "1.148",
+    "nome": "Simple Service Discovery Protocol",
+    "exemplo": "st=upnp:rootdevice\nmx=5\nman=\"ssdp:discover\""
+  },
+  {
+    "id": "1.149",
+    "nome": "Simple Symmetric Transport Protocol",
+    "exemplo": "command=HELO\nnode_id=SSTP-NODE-01\ncapabilities=BASE"
+  },
+  {
+    "id": "1.150",
+    "nome": "Simple Update Protocol",
+    "exemplo": "namespace=update.example.com\nid=SUP-001\nstatus=available"
+  },
+  {
+    "id": "1.151",
+    "nome": "SIP extensions for the IP Multimedia Subsystem",
+    "exemplo": "feature=reg-event\nsupported=path\nrequire=precondition"
+  },
+  {
+    "id": "1.152",
+    "nome": "Skinny Client Control Protocol",
+    "exemplo": "message=StationRegister\ndevice=SEP001122334455\nip=192.168.1.50"
+  },
+  {
+    "id": "1.153",
+    "nome": "SOAP",
+    "exemplo": "action=GetWeather\nendpoint=http://weather.example.com\nbody=<City>London</City>"
+  },
+  {
+    "id": "1.154",
+    "nome": "Software Upgrade Protocol",
+    "exemplo": "device=RouterXYZ\nversion=15.1(4)M12\nprotocol=SUP"
+  },
+  {
+    "id": "1.155",
+    "nome": "SPDY",
+    "exemplo": "method=GET\npath=/index.html\nversion=SPDY/3\nhost=www.example.com"
+  },
+  {
+    "id": "1.156",
+    "nome": "Simple Protocol for Independent Computing Environments",
+    "exemplo": "command=SPICE_INIT\nchannel=main\nversion=0.1"
+  },
+  {
+    "id": "1.157",
+    "nome": "Streaming Text Oriented Messaging Protocol",
+    "exemplo": "command=CONNECT\naccept_version=1.2\nhost=stomp.example.com"
+  },
+  {
+    "id": "1.158",
+    "nome": "STUN",
+    "exemplo": "method=Binding\nclass=Request\ntransaction_id=0x1a2b3c"
+  },
+  {
+    "id": "1.159",
+    "nome": "Sun RPC",
+    "exemplo": "program=100003\nversion=2\nprocedure=1"
+  },
+  {
+    "id": "1.160",
+    "nome": "Tabular Data Stream",
+    "exemplo": "type=SQLBatch\npacket_size=512\ndatabase=master"
+  },
+  {
+    "id": "1.161",
+    "nome": "TCN Protocol",
+    "exemplo": "report_type=COVID-19\nkey=TCN-ABCDEF...\ncontact_date=20230711"
+  },
+  {
+    "id": "1.162",
+    "nome": "Telnet",
+    "exemplo": "command=DO\noption=24\nsubnegotiation=TERMINAL_TYPE"
+  },
+  {
+    "id": "1.163",
+    "nome": "Time Protocol",
+    "exemplo": "port=37\nprotocol=TIME\nformat=UTC"
+  },
+  {
+    "id": "1.164",
+    "nome": "Tor (network)",
+    "exemplo": "circuit_id=TOR-123\nhop=3\nonion_address=abcdef.onion"
+  },
+  {
+    "id": "1.165",
+    "nome": "Traversal Using Relays around NAT",
+    "exemplo": "method=Binding\nattribute=XOR-MAPPED-ADDRESS\nvalue=192.0.2.1:54321"
+  },
+  {
+    "id": "1.166",
+    "nome": "TZSP",
+    "exemplo": "version=1\nencap=ETHER\nport=37008"
+  },
+  {
+    "id": "1.167",
+    "nome": "UDP-based Data Transfer Protocol",
+    "exemplo": "session_id=UDT-001\nseq=1000\npayload_size=1456"
+  },
+  {
+    "id": "1.168",
+    "nome": "Uniform Resource Identifier",
+    "exemplo": "scheme=https\npath=/resource\nquery=param=value"
+  },
+  {
+    "id": "1.169",
+    "nome": "Variant object",
+    "exemplo": "type=VT_I4\nvalue=42\nvariant_id=VAR001"
+  },
+  {
+    "id": "1.170",
+    "nome": "Video Acceleration API",
+    "exemplo": "profile=H264_Main\nsurface_type=VA_RT_FORMAT_YUV420\nentrypoint=VAEntrypointVLD"
+  },
+  {
+    "id": "1.171",
+    "nome": "Weave (protocol)",
+    "exemplo": "profile=0x00000001\nmessage_type=WRITE\nattribute=0x00000002"
+  },
+  {
+    "id": "1.172",
+    "nome": "Web Application Messaging Protocol",
+    "exemplo": "protocol=WAMPv2\nrealm=realm1\nrole=subscriber"
+  },
+  {
+    "id": "1.173",
+    "nome": "Web Application Open Platform Interface",
+    "exemplo": "method=GET\npath=/index.html\nversion=HTTP/1.1\nhost=www.example.com"
+  },
+  {
+    "id": "1.174",
+    "nome": "WebNFS",
+    "exemplo": "procedure=LOOKUP\nfh=0x89abcdef\nfilename=document.pdf"
+  },
+  {
+    "id": "1.175",
+    "nome": "WebSocket",
+    "exemplo": "method=GET\npath=/chat\nversion=HTTP/1.1\nupgrade=websocket"
+  },
+  {
+    "id": "1.176",
+    "nome": "WebTorrent",
+    "exemplo": "info_hash=web456...\npeer_id=WT789...\nport=6882"
+  },
+  {
+    "id": "1.177",
+    "nome": "Wire protocol",
+    "exemplo": "magic=0xD1CEFACE\nversion=1\ncommand=INV"
+  },
+  {
+    "id": "1.178",
+    "nome": "Wireless Communications Transfer Protocol",
+    "exemplo": "transaction=Push\nport=9200\ncontent_type=application/vnd.wap.connectivity-wbxml"
+  },
+  {
+    "id": "1.179",
+    "nome": "X Image Extension",
+    "exemplo": "extension=X-IMAGE\nopcode=PutImage\nwindow=0x1a00001"
+  },
+  {
+    "id": "1.180",
+    "nome": "X video extension",
+    "exemplo": "extension=XVideo\nport=1\nadaptor=0"
+  },
+  {
+    "id": "1.181",
+    "nome": "X Window System protocols and architecture",
+    "exemplo": "opcode=CreateWindow\nwindow=0x2000001\nparent=0x1a00001"
+  },
+  {
+    "id": "1.182",
+    "nome": "X-Video Bitstream Acceleration",
+    "exemplo": "surface_id=XVA-001\npicture_type=I\nbuffer=0x3000000"
+  },
+  {
+    "id": "1.183",
+    "nome": "X-Video Motion Compensation",
+    "exemplo": "method=XvMC\nsurface_id=XVMC-001\nsubpicture=0"
+  },
+  {
+    "id": "1.184",
+    "nome": "X.400",
+    "exemplo": "mta=MTA-001\nrecipient=/C=BR/ADMD=brnet/PRMD=example/O=user"
+  },
+  {
+    "id": "1.185",
+    "nome": "XML",
+    "exemplo": "version=1.0\nencoding=UTF-8\nroot=<root><element/></root>"
+  },
+  {
+    "id": "1.186",
+    "nome": "XML Configuration Access Protocol",
+    "exemplo": "operation=get-config\nsource=running\nfilter=<users/>"
+  },
+  {
+    "id": "1.187",
+    "nome": "XMPP",
+    "exemplo": "from=user@example.com\nto=contact@domain.org\nbody=Hello XMPP"
+  },
+  {
+    "id": "1.188",
+    "nome": "Z39.50",
+    "exemplo": "query=@attr 1=4 \"web services\"\nprotocol=Z39.50\nversion=3"
+  },
+  {
+    "id": "1.189",
+    "nome": "Zcash",
+    "exemplo": "txid=zcash123...\nshielded=true\nvalue=1.25"
+  },
+  {
+    "id": "1.190",
+    "nome": "Zerocoin protocol",
+    "exemplo": "denomination=10\nserial=ZCOIN-ABC...\ncommitment=cmt123"
+  },
+  {
+    "id": "1.191",
+    "nome": "ZeroNet",
+    "exemplo": "site=1HeLLo4uzja...\nfile=/content.json\ninner_path=data.json"
+  }
+]

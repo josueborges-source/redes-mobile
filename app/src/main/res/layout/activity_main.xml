@@ -1,0 +1,98 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- ToggleButton no topo -->
+    <ToggleButton
+        android:id="@+id/model_switch"
+        android:layout_width="180dp"
+    android:layout_height="40dp"
+    android:textOff="Modelo OSI"
+    android:textOn="Modelo TCP/IP"
+    android:checked="false"
+    android:layout_gravity="center_horizontal"
+    android:layout_marginBottom="12dp"
+    android:textSize="12sp" />
+
+    <!-- Container principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- Coluna das Camadas (20%) -->
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.25"
+            android:paddingEnd="4dp">
+
+            <LinearLayout
+                android:id="@+id/layers_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+        </ScrollView>
+
+        <!-- Container de Requisição/Resposta (80%) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Quadros (80% de altura) - ALINHADOS NO TOPO -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="80"
+                android:orientation="horizontal">
+
+                <!-- Requisição (50%) -->
+                <ScrollView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#E0F7FA"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:id="@+id/request_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Requisição"
+                        android:fontFamily="monospace"
+                        android:textSize="14sp"/>
+                </ScrollView>
+
+                <!-- Resposta (50%) -->
+                <ScrollView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#FFF3E0"
+                    android:padding="8dp"
+                    android:paddingTop="0dp"> <!-- Força padding idêntico ao da Requisição -->
+
+                    <TextView
+                        android:id="@+id/response_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Resposta"
+                        android:fontFamily="monospace"
+                        android:textSize="14sp"
+                        android:includeFontPadding="false"/> <!-- Remove espaçamento extra da fonte -->
+                </ScrollView>
+            </LinearLayout>
+
+            <!-- Espaço vazio abaixo (20%) -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="20"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

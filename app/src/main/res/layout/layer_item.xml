@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="0dp"
+    android:background="#FAFAFA">
+
+    <Button
+        android:id="@+id/layer_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+    android:minHeight="40dp"
+    android:text="Camada"
+    android:background="#3F51B5"
+    android:textColor="#FFFFFF"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:includeFontPadding="false"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:textSize="14sp"
+    android:gravity="center_vertical|start"/>
+
+    <LinearLayout
+        android:id="@+id/protocols_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:padding="0dp"/>
+
+    <Button
+        android:id="@+id/more_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="..." />
+
+
+</LinearLayout>

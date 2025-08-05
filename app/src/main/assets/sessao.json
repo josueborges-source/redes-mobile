@@ -1,0 +1,64 @@
+{
+  "protocolos_sessao": [
+    {
+      "id": "3.1",
+      "nome": "Named Pipe",
+      "descricao": "Mecanismo de comunicação interprocessos em sistemas operacionais",
+      "associacoes_apresentacao": ["2.1", "2.3", "2.4"]
+    },
+    {
+      "id": "3.2",
+      "nome": "NetBIOS",
+      "descricao": "Interface de programação para serviços de rede em LAN",
+      "associacoes_apresentacao": ["2.2", "2.4", "2.7"]
+    },
+    {
+      "id": "3.3",
+      "nome": "SAP",
+      "descricao": "Session Announcement Protocol - Para descoberta de sessões multicast",
+      "associacoes_apresentacao": ["2.1", "2.8", "2.5"]
+    },
+    {
+      "id": "3.4",
+      "nome": "PPTP",
+      "descricao": "Point-to-Point Tunneling Protocol - Para redes privadas virtuais",
+      "associacoes_apresentacao": ["2.5", "2.10", "2.3"]
+    },
+    {
+      "id": "3.5",
+      "nome": "RTP",
+      "descricao": "Real-time Transport Protocol - Para entrega de dados em tempo real",
+      "associacoes_apresentacao": ["2.8", "2.1", "2.5"]
+    },
+    {
+      "id": "3.6",
+      "nome": "SOCKS",
+      "descricao": "Protocolo de túnel para comunicação através de proxies",
+      "associacoes_apresentacao": ["2.5", "2.10", "2.4"]
+    },
+    {
+      "id": "3.7",
+      "nome": "X.225",
+      "descricao": "Protocolo de sessão OSI para estabelecimento de conexões",
+      "associacoes_apresentacao": ["2.3", "2.12", "2.1"]
+    },
+    {
+      "id": "3.8",
+      "nome": "L2TP",
+      "descricao": "Layer 2 Tunneling Protocol - Para VPNs",
+      "associacoes_apresentacao": ["2.5", "2.3", "2.10"]
+    },
+    {
+      "id": "3.9",
+      "nome": "H.245",
+      "descricao": "Protocolo de controle para comunicações multimídia",
+      "associacoes_apresentacao": ["2.8", "2.3", "2.9"]
+    },
+    {
+      "id": "3.10",
+      "nome": "SDP",
+      "descricao": "Session Description Protocol - Para negociação de mídia",
+      "associacoes_apresentacao": ["2.8", "2.1", "2.5"]
+    }
+  ]
+}

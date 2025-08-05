@@ -1,0 +1,100 @@
+{
+  "protocolos_sessao": [
+    {
+      "id": "2.1",
+      "nome": "MIME",
+      "descricao": "Multipurpose Internet Mail Extensions - Padronização de formatos para mensagens não-ASCII",
+      "associacoes_aplicacao": [
+        "1.60", "1.61", "1.62", "1.63", "1.86", "1.91", "1.95", "1.140", "1.187"
+      ]
+    },
+    {
+      "id": "2.2",
+      "nome": "XDR",
+      "descricao": "External Data Representation - Serialização de dados independente de plataforma",
+      "associacoes_aplicacao": [
+        "1.106", "1.160", "1.159", "1.7", "1.174"
+      ]
+    },
+    {
+      "id": "2.3",
+      "nome": "ASN.1",
+      "descricao": "Abstract Syntax Notation One - Padrão para descrição de estruturas de dados",
+      "associacoes_aplicacao": [
+        "1.32", "1.44", "1.146", "1.122", "1.16", "1.78", "1.96"
+      ]
+    },
+    {
+      "id": "2.4",
+      "nome": "ASCII",
+      "descricao": "American Standard Code for Information Interchange - Codificação de caracteres",
+      "associacoes_aplicacao": [
+        "1.20", "1.47", "1.120", "1.163", "1.76", "1.86", "1.162"
+      ]
+    },
+    {
+      "id": "2.5",
+      "nome": "TLS",
+      "descricao": "Transport Layer Security - Criptografia para comunicação segura",
+      "associacoes_aplicacao": [
+        "1.60", "1.61", "1.63", "1.42", "1.43", "1.135", "1.140", "1.187", "1.155", "1.175"
+      ]
+    },
+    {
+      "id": "2.6",
+      "nome": "PGP",
+      "descricao": "Pretty Good Privacy - Criptografia para autenticação e privacidade",
+      "associacoes_aplicacao": [
+        "1.86", "1.91", "1.95", "1.143"
+      ]
+    },
+    {
+      "id": "2.7",
+      "nome": "NetBIOS",
+      "descricao": "Network Basic Input/Output System - Serviços de sessão para redes locais",
+      "associacoes_aplicacao": [
+        "1.136", "1.83", "1.141", "1.154"
+      ]
+    },
+    {
+      "id": "2.8",
+      "nome": "SDP",
+      "descricao": "Session Description Protocol - Negociação de parâmetros de mídia",
+      "associacoes_aplicacao": [
+        "1.140", "1.124", "1.125", "1.131", "1.89"
+      ]
+    },
+    {
+      "id": "2.9",
+      "nome": "SIP",
+      "descricao": "Session Initiation Protocol - Controle de sessões multimídia",
+      "associacoes_aplicacao": [
+        "1.140", "1.89", "1.92", "1.151", "1.152"
+      ]
+    },
+    {
+      "id": "2.10",
+      "nome": "SOCKS",
+      "descricao": "Protocolo de túnel para comunicação através de firewalls",
+      "associacoes_aplicacao": [
+        "1.60", "1.61", "1.63", "1.135", "1.175"
+      ]
+    },
+    {
+      "id": "2.11",
+      "nome": "SSH",
+      "descricao": "Secure Shell - Sessão segura para acesso remoto",
+      "associacoes_aplicacao": [
+        "1.135", "1.162", "1.130", "1.99"
+      ]
+    },
+    {
+      "id": "2.12",
+      "nome": "RPC",
+      "descricao": "Remote Procedure Call - Chamada de procedimento remoto",
+      "associacoes_aplicacao": [
+        "1.7", "1.106", "1.159", "1.25", "1.71", "1.174"
+      ]
+    }
+    ]
+  }
